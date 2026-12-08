@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education | RR Personal Website</title>
+  <link rel="icon" type="image/png" href="logo.jpg">
+  <link rel="stylesheet" href="WebsiteStyle.css">
+</head>
+
+<body id="top">
+<section class="hero-banner">
+
+<!-- Introduction Background Video -->
+
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="homematerials/backgroundhomepage.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay"></div>
+
+    <nav>
+      <a href="Home Page.html" >Home</a>
+      <a href="Biodata.html" >Biodata</a>
+      <a href="Experience.html" >Experience</a>
+      <a href="Education.html" class="active">Education</a>
+      <a href="Family.html" >Family</a>
+      <a href="Gallery.html" >Gallery</a>
+      <a href="Hobbies.html" >Hobbies</a>
+      <a href="Contact.html" >Contact</a>
+    </nav>
+
+<!-- Mini Clock -->
+
+    <div style="text-align: center; position: relative; z-index: 2; margin-top: 15px;">
+      <div id="live-clock" class="clock-pill"></div>
+    </div>
+
+<!-- Section 1 -->
+
+    <header>
+      <div class="brand-badge">ACADEMIC TIMELINE</div>
+      <h1>My <span>Education</span></h1>
+      <p>Institutions, qualifications and academic milestones from school to university.</p>
+    </header>
+
+</section>
+  
+  <div class="container" style="padding-top: 120px; padding-bottom: 120px;">
+    <main class="bento-grid">
+
+      <section class="bento-card span-12">
+        <h2>Educational Background Summary</h2><br>
+        <table>
+          <caption>Academic Timeline</caption>
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Institution</th>
+              <th>Level</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>2024 - Present</td>
+              <td>Universiti Teknologi MARA (UiTM)</td>
+              <td>Diploma in Information Management</td>
+              <td><mark>Ongoing | CGPA: 3.90</mark></td>
+            </tr>
+            <tr>
+              <td>2019 - 2023</td>
+              <td>SMK Bandaraya Kota Kinabalu</td>
+              <td>Sijil Pelajaran Malaysia (SPM)</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>2013 - 2018</td>
+              <td>SK Mutiara Kota Kinabalu</td>
+              <td>UPSR</td>
+              <td>Completed</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+
+<section class="academic-banner" style="background-image: linear-gradient(rgba(255, 240, 245, 0.85), rgba(255, 228, 235, 0.9)), url('educationmaterials/form5classmates.jpg'); background-size: cover; background-repeat: no-repeat; background-position: center;">
+  <div class="academic-content">
+    <h3>Academic Highlights</h3>
+
+    <ol class="academic-list">
+      <li>4.00 CGPA - Semester 1</li>
+      <li>Academic excellence & dean's list pursuit</li>
+      <li>Pursuing diploma in Information Management (JSI110)</li>
+      <li>Industrial Training - Lyn's Choice Food Industries</li>
+      <li>AWS CendekiAwan Malaysia PartyRock Competition</li>
+      <li>Modal Aspirasi Utama 1 - 5</li>
+      <li>English Placement Test (EPT) - Successfully Passed</li>
+      <li>Leadership & Team Collaboration</li>
+      <li>University club involvement</li>
+    </ol>
+
+  </div>
+</section>
+
+<!-- Clock Scripting -->
+
+<script>
+  function updateClock() {
+    const now = new Date();
+    const dateOptions = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
+    const dateStr = now.toLocaleDateString('en-GB', dateOptions);
+    const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+    const timeStr = now.toLocaleTimeString('en-US', timeOptions);
+    
+    document.getElementById('live-clock').textContent = `${dateStr} • ${timeStr}`;
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+</script>
+
+<!-- Up Navigation -->
+  
+<a href="#top" id="backToTop" title="Back to top">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 11l-5-5-5 5"></path>
+    <path d="M17 18l-5-5-5 5"></path>
+  </svg>
+</a>
+
+<footer>
+  <div class="footer-text">
+    <p>&copy; 2026<strong> Raihanah Rahim (2024694072)</strong>. Strictly for academic evaluation purposes.</p>
+    <p>&bull; Last Updated: December 2026 | IMD318 Individual Project &bull;</p>
+  </div>
+
+  <div class="footer-socials">
+
+    <a href="https://www.tiktok.com/@lanaderayn?_r=1&_t=ZS-9C0zVYgKZld" target="_blank" aria-label="TikTok" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+    </a>
+
+    <a href="https://www.instagram.com/raysofhanna?bqrl=MTViY3N5OXhlYmhtMw%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+    </a>
+
+    <a href="https://wa.me/60100000000" target="_blank" aria-label="WhatsApp" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>

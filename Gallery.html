@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | RR Personal Website</title>
+  <link rel="icon" type="image/png" href="logo.jpg">
+  <link rel="stylesheet" href="WebsiteStyle.css">
+</head>
+
+<body id="top">
+<section class="hero-banner">
+
+<!-- Introduction Background Video -->
+
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="homematerials/backgroundhomepage.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay"></div>
+
+    <nav>
+      <a href="Home Page.html" >Home</a>
+      <a href="Biodata.html" >Biodata</a>
+      <a href="Experience.html" >Experience</a>
+      <a href="Education.html" >Education</a>
+      <a href="Family.html" >Family</a>
+      <a href="Gallery.html" class="active">Gallery</a>
+      <a href="Hobbies.html" >Hobbies</a>
+      <a href="Contact.html" >Contact</a>
+    </nav>
+
+<!-- Mini Clock -->
+
+    <div style="text-align: center; position: relative; z-index: 2; margin-top: 15px;">
+      <div id="live-clock" class="clock-pill"></div>
+    </div>
+
+<!-- Section 1 -->
+ 
+    <header>
+      <div class="brand-badge">CAPTURED MOMENTS</div>
+      <h1>Photo <span>Gallery</span></h1>
+      <p>A collection of campus life, family gatherings, and favorite scenery.</p>
+    </header>
+
+</section>
+
+<!-- Section 2 -->
+
+<div class="container" style="padding-top: 60px; padding-bottom: 80px;">
+
+  <input type="radio" name="gallery-cat" id="cat-all" checked hidden>
+  <input type="radio" name="gallery-cat" id="cat-campus" hidden>
+  <input type="radio" name="gallery-cat" id="cat-game" hidden>
+  <input type="radio" name="gallery-cat" id="cat-food" hidden>
+
+  <div class="gallery-filters">
+    <label for="cat-all" class="filter-btn">All Moments</label>
+    <label for="cat-campus" class="filter-btn">Campus Life</label>
+    <label for="cat-game" class="filter-btn">Beyond the Game</label>
+    <label for="cat-food" class="filter-btn">Kitchen Diaries</label>
+  </div>
+
+  <div class="gallery-grid">
+
+    <a href="#img1" class="gallery-item campus">
+      <img src="gallerymaterials/Campus Life/6107066487437727085.jpg" alt="Group Photo with Sir Ismail">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">CAMPUS LIFE</span>
+        <h3>Open House of Sir Ismail</h3>
+      </div>
+    </a>
+
+    <a href="#img2" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727126.jpg" alt="Group Photo with the MLBB Players">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>Champion of SUKOL 2025</h3>
+      </div>
+    </a>
+
+    <a href="#img3" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411964.jpg" alt="Chicken Curry MAMAK Style">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Chicken Curry MAMAK Style</h3>
+      </div>
+    </a>
+
+    <a href="#img4" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727127.jpg" alt="MPL Players, Natco">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>First Time Watching MPL at the Venue</h3>
+      </div>
+    </a>
+
+<!-- Contoh Item Video -->
+    <a href="#vid1" class="gallery-item campus">
+      <video autoplay muted loop playsinline>
+        <source src="gallerymaterials/Campus Life/copy_2A4BF615-CF28-4D0B-9651-D4B3B4121786.mp4" type="video/mp4">
+      </video>
+        <div class="gallery-overlay">
+          <span class="gallery-badge">CAMPUS LIFE • VIDEO</span>
+          <h3>Result of Semester 1</h3>
+        </div>
+    </a>
+
+    <a href="#img5" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411957.jpg" alt="Chicken Buttermilk">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>First Time Learning How to Cook Chicken Buttermilk</h3>
+      </div>
+    </a>
+
+    <a href="#img6" class="gallery-item campus">
+      <img src="gallerymaterials/Campus Life/6107066487437727084.jpg" alt="A Moment After the Final Exam">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">CAMPUS LIFE</span>
+        <h3>Semester 1: Post-Exam Moments</h3>
+      </div>
+    </a>
+
+    <a href="#img7" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411958.jpg" alt="Dumpling with Chilly Oil">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Dumpling with Chilly Oil</h3>
+      </div>
+    </a>
+
+    <a href="#img8" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411959.jpg" alt="Ingredients of Fried Rice">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Taking A Vibe Before Cooking</h3>
+      </div>
+    </a>
+
+    <a href="#img9" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727131.jpg" alt="My Picture with Mock Cheque">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>Champion of Intervarsity Ladies Championship MLBB Tournament</h3>
+      </div>
+    </a>
+
+    <a href="#img10" class="gallery-item campus">
+      <img src="gallerymaterials/Campus Life/6107066487437727088.jpg" alt="Picture with All Sukol Athlete of Kolej Zamrud">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">CAMPUS LIFE</span>
+        <h3>One Last Frame of Sukol 2025</h3>
+      </div>
+    </a>
+
+    <a href="#img11" class="gallery-item campus">
+      <img src="gallerymaterials/Campus Life/6107066487437727117.jpg" alt="Picture of JSI1105A members">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">CAMPUS LIFE</span>
+        <h3>The End of SULAM programme</h3>
+      </div>
+    </a>
+
+    <a href="#img12" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6107021708108698753.jpg" alt="Cake Lumut with Different Size">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Cake Lumut with Different Size</h3>
+      </div>
+    </a>
+
+    <a href="#img13" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727134.jpg" alt="My Picture with Mock Cheque">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>Champion of Intervarsity Ladies Championship MLBB Tournament</h3>
+      </div>
+    </a>
+
+    <a href="#img14" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727138.jpg" alt="Mirror Selfie with SUKMA Teammates">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>SUKMA Teammates</h3>
+      </div>
+    </a>
+
+    <a href="#img15" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411966.jpg" alt="Lidah Kucing Cookies">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Lidah Kucing Cookies</h3>
+      </div>
+    </a>
+
+    <a href="#img16" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411963.jpg" alt="Homemade Mini Murtabak">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Homemade Mini Murtabak</h3>
+      </div>
+    </a>
+
+    <a href="#img17" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727142.jpg" alt="Super Karisma 2025">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>Super Karisma 2025</h3>
+      </div>
+    </a>
+
+    <a href="#img18" class="gallery-item game">
+      <img src="gallerymaterials/Beyond the Games/6107066487437727132.jpg" alt="Runner-up SUPRO 2025">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">BEYOND THE GAME</span>
+        <h3>Runner-up SUPRO 2025</h3>
+      </div>
+    </a>
+    
+    <a href="#img19" class="gallery-item food">
+      <img src="gallerymaterials/Kitchen Diaries/6109318287251411962.jpg" alt="Spaghetti Aglio e olio">
+      <div class="gallery-overlay">
+        <span class="gallery-badge">KITCHEN DIARIES</span>
+        <h3>Spaghetti Aglio e olio</h3>
+      </div>
+    </a>
+  </div>
+</div>
+
+<!-- PICTURE POP UP -->
+
+<div id="img1" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Campus Life/6107066487437727085.jpg" alt="Group Photo with Sir Ismail">
+    <p>Open House of Sir Ismail</p>
+  </div>
+</div>
+
+<div id="img2" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727126.jpg" alt="Group Photo with the MLBB Players">
+    <p>Champion of SUKOL 2025</p>
+  </div>
+</div>
+
+<div id="img3" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411964.jpg" alt="Chicken Curry MAMAK Style">
+    <p>Chicken Curry MAMAK Style</p>
+  </div>
+</div>
+
+<div id="img4" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727127.jpg" alt="MPL Players, Natco">
+    <p>First Time Watching MPL at the Venue</p>
+  </div>
+</div>
+
+<div id="vid1" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <video controls playsinline>
+      <source src="gallerymaterials/Campus Life/copy_2A4BF615-CF28-4D0B-9651-D4B3B4121786.mp4" type="video/mp4">
+    </video>
+    <p>Result of Semester 1</p>
+  </div>
+</div>
+
+<div id="img5" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411957.jpg" alt="Chicken Buttermilk">
+    <p>First Time Learning How to Cook Chicken Buttermilk</p>
+  </div>
+</div>
+
+<div id="img6" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Campus Life/6107066487437727084.jpg" alt="A Moment After the Final Exam">
+    <p>Semester 1: Post-Exam Moments</p>
+  </div>
+</div>
+
+<div id="img7" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411958.jpg" alt="Dumpling with Chilly Oil">
+    <p>Dumpling with Chilly Oil</p>
+  </div>
+</div>
+
+<div id="img8" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411959.jpg" alt="Ingredients of Fried Rice">
+    <p>Taking A Vibe Before Cooking</p>
+  </div>
+</div>
+
+<div id="img9" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727131.jpg" alt="My Picture with Mock Cheque">
+    <p>Champion of Intervarsity Ladies Championship MLBB Tournament</p>
+  </div>
+</div>
+
+<div id="img10" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Campus Life/6107066487437727088.jpg" alt="Picture with All Sukol Athlete of Kolej Zamru">
+    <p>One Last Frame of Sukol 2025</p>
+  </div>
+</div>
+
+<div id="img11" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Campus Life/6107066487437727117.jpg" alt="Picture of JSI1105A members">
+    <p>The End of SULAM programme</p>
+  </div>
+</div>
+
+<div id="img12" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6107021708108698753.jpg" alt="Cake Lumut with Different Size">
+    <p>Cake Lumut with Different Size</p>
+  </div>
+</div>
+
+<div id="img13" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727134.jpg" alt="My Picture with Mock Cheque">
+    <p>Champion of Intervarsity Ladies Championship MLBB Tournament</p>
+  </div>
+</div>
+
+<div id="img14" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727138.jpg" alt="Mirror Selfie with SUKMA Teammates">
+    <p>SUKMA Teammates</p>
+  </div>
+</div>
+
+<div id="img15" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411966.jpg" alt="Lidah Kucing Cookies">
+    <p>Lidah Kucing Cookies</p>
+  </div>
+</div>
+
+<div id="img16" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411963.jpg" alt="Homemade Mini Murtabak">
+    <p>Homemade Mini Murtabak</p>
+  </div>
+</div>
+
+<div id="img17" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727142.jpg" alt="Super Karisma 2025">
+    <p>Super Karisma 2025</p>
+  </div>
+</div>
+
+<div id="img18" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Beyond the Games/6107066487437727132.jpg" alt="Runner-up SUPRO 2025">
+    <p>Runner-up SUPRO 2025</p>
+  </div>
+</div>
+
+<div id="img19" class="lightbox-modal">
+  <a href="#close" class="lightbox-bg"></a>
+  <a href="#close" class="lightbox-close">&times;</a>
+  <div class="lightbox-content">
+    <img src="gallerymaterials/Kitchen Diaries/6109318287251411962.jpg" alt="Spaghetti Aglio e olio">
+    <p>Spaghetti Aglio e olio</p>
+  </div>
+</div>
+
+<!-- Clock Scripting -->
+
+<script>
+  function updateClock() {
+    const now = new Date();
+    const dateOptions = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
+    const dateStr = now.toLocaleDateString('en-GB', dateOptions);
+    const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+    const timeStr = now.toLocaleTimeString('en-US', timeOptions);
+    
+    document.getElementById('live-clock').textContent = `${dateStr} • ${timeStr}`;
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+</script>
+
+<!-- Up Navigation -->
+  
+<a href="#top" id="backToTop" title="Back to top">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 11l-5-5-5 5"></path>
+    <path d="M17 18l-5-5-5 5"></path>
+  </svg>
+</a>
+
+<footer>
+  <div class="footer-text">
+    <p>&copy; 2026<strong> Raihanah Rahim (2024694072)</strong>. Strictly for academic evaluation purposes.</p>
+    <p>&bull; Last Updated: December 2026 | IMD318 Individual Project &bull;</p>
+  </div>
+
+  <div class="footer-socials">
+
+    <a href="https://www.tiktok.com/@lanaderayn?_r=1&_t=ZS-9C0zVYgKZld" target="_blank" aria-label="TikTok" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+    </a>
+
+    <a href="https://www.instagram.com/raysofhanna?bqrl=MTViY3N5OXhlYmhtMw%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+    </a>
+
+    <a href="https://wa.me/60100000000" target="_blank" aria-label="WhatsApp" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>

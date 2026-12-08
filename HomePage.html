@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Website Portfolio">
+  <title>Home | RR Personal Website</title>
+  <link rel="icon" type="image/png" href="logo.jpg">
+  <link rel="stylesheet" href="WebsiteStyle.css">
+</head>
+
+<body id="top">
+<section class="hero-banner">
+
+<!-- Introduction Background Video -->
+
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="homematerials/backgroundhomepage.mp4" type="video/mp4">
+  </video>
+
+  <div class="hero-overlay"></div>
+
+    <nav>
+      <a href="Home Page.html" class="active">Home</a>
+      <a href="Biodata.html" >Biodata</a>
+      <a href="Experience.html" >Experience</a>
+      <a href="Education.html" >Education</a>
+      <a href="Family.html" >Family</a>
+      <a href="Gallery.html" >Gallery</a>
+      <a href="Hobbies.html" >Hobbies</a>
+      <a href="Contact.html" >Contact</a>
+    </nav>
+
+<!-- Mini Clock -->
+
+    <div style="text-align: center; position: relative; z-index: 2; margin-top: 15px;">
+      <div id="live-clock" class="clock-pill"></div>
+    </div>
+
+<!-- Section 1 -->
+
+    <header>
+      <div class="brand-badge">Welcome to RR Personal Website</div>
+      <h1>The Official&nbsp;<span>Raihanah Space</span></h1>
+      <p>Your central spot to explore my background, personality and unique identity.</p>
+    </header>
+
+</section>
+
+<!-- Section 2 -->
+
+    <div class="container">
+      <div style="min-height: 100vh; display: flex; flex-wrap: wrap; gap: 28px; align-items: center; justify-content: center; box-sizing: border-box; padding: 40px 20px;">
+       
+       <div class="avatar-wrapper">
+        <img src="homematerials/myface.jpg" alt="My Profile Photo" class="avatar-bubbly">
+        <img src="https://cdn.pixabay.com/animation/2023/06/28/22/13/22-13-22-529_512.gif" alt="Gif of Rose" class="avatar-gif-badge">
+      </div>
+
+        <div style="flex: 1; min-width: 520px;">
+          <span class="brand-badge" style="margin-bottom: 14px;">HEY THERE!</span>
+          <h2 >I'm <mark>Raihanah Binti Rahim</mark></h2>
+          <p >You might know my name, recognise my face, or even know me personally. But how much do you really know about me? There's more to my story than just the person you see. So, why not get to know me a little better?</p>
+          <a href="Biodata.html" class="btn-pill">You Know My Name, But Do You Know My Story? &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+<!-- Section 3 -->
+
+      <section class="glimpse-section">
+        <div class="glimpse-header">
+          <span class="brand-badge">PERSONALITY & INTERESTS</span>
+          <h2>A Glimpse Into My World</h2>
+          <p>A closer look at the things that shape who I am, the interests I enjoy and the little moments that keep me inspired.</p>
+        </div>
+
+      <div class="glimpse-grid">
+      <!-- Box 1 -->
+          <a href="Education.html" class="glimpse-card">
+          <div class="glimpse-img-box">
+          <img src="homematerials/certificate.jpg" alt="My Education Certificate">
+          </div>
+          <h3>My Education</h3>
+          <p>A glimpse into my academic journey and the experiences that have shaped my learning.</p>
+          </a>
+
+      <!-- Box 2 -->
+          <a href="Hobbies.html" class="glimpse-card">
+          <div class="glimpse-img-box">
+          <img src="homematerials/gamingsetup.jpg" alt="My Hobbies; Gaming Setup">
+          </div>
+          <h3>Things I Love</h3>
+          <p>Discover the hobbies, interests and activities that I enjoy in my everyday life.</p>
+          </a>
+
+      <!-- Box 3 -->
+         <a href="Gallery.html" class="glimpse-card">
+          <div class="glimpse-img-box">
+          <img src="homematerials/polaroid.jpg" alt="The Stack of Polaroid">
+          </div>
+          <h3>Little Moments</h3>
+          <p>A collection of memories, photographs and moments worth looking back on.</p>
+          </a>
+      </div>
+      </section>
+
+<!-- Up Navigation -->
+  
+<a href="#top" id="backToTop" title="Back to top">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M17 11l-5-5-5 5"></path>
+    <path d="M17 18l-5-5-5 5"></path>
+  </svg>
+</a>
+
+<!-- Clock Scripting -->
+
+<script>
+  function updateClock() {
+    const now = new Date();
+    const dateOptions = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
+    const dateStr = now.toLocaleDateString('en-GB', dateOptions);
+    const timeOptions = { hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: true };
+    const timeStr = now.toLocaleTimeString('en-US', timeOptions);
+    
+    document.getElementById('live-clock').textContent = `${dateStr} • ${timeStr}`;
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+</script>
+
+<footer>
+  <div class="footer-text">
+    <p>&copy; 2026<strong> Raihanah Rahim (2024694072)</strong>. Strictly for academic evaluation purposes.</p>
+    <p>&bull; Last Updated: December 2026 | IMD318 Individual Project &bull;</p>
+  </div>
+
+  <div class="footer-socials">
+
+    <a href="https://www.tiktok.com/@lanaderayn?_r=1&_t=ZS-9C0zVYgKZld" target="_blank" aria-label="TikTok" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+    </a>
+
+    <a href="https://www.instagram.com/raysofhanna?bqrl=MTViY3N5OXhlYmhtMw%3D%3D&utm_source=qr" target="_blank" aria-label="Instagram" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+    </a>
+
+    <a href="https://wa.me/60100000000" target="_blank" aria-label="WhatsApp" class="social-pill">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
